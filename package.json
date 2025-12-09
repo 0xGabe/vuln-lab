@@ -1,0 +1,17 @@
+{
+  "name": "my-internal-project",
+  "version": "1.0.0",
+  "description": "Projeto fictício vulnerável a Dependency Confusion para fins de estudo.",
+  "private": false,
+  "dependencies": {
+    "corp-logger": "1.0.0",
+    "corp-auth": "2.0.0",
+    "corp-payments": "3.1.4",
+    "@internal/utils": "1.2.0",
+    "@internal/security": "0.9.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "ssh://git.internal.example.com/my-internal-project.git"
+  }
+}
